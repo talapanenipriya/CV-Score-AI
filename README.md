@@ -1,6 +1,6 @@
 # CV-Score-AI
 AI-powered resume analyzer in Google Colab that matches skills and scores resume–job similarity using TF-IDF.
-# ResumeIQ – AI-Powered Resume Analyzer
+# AI-Powered Resume Analyzer
 
 Compare a PDF resume with a job description, see which skills match or are missing, and get suggestions to improve. Runs entirely in Google Colab, with no local Python installation, paid APIs or API keys.
 
